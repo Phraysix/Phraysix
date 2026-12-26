@@ -2,7 +2,7 @@
 
 ###  Software Engineering Student | C/C++ Developer | Founder of NextGen Devs
 
-I am a 3rd-year Software Engineering student passionate about solving real-world problems through efficient code.
+I am a 4th-year Software Engineering student passionate about solving real-world problems through efficient code.
 
 ---
 
